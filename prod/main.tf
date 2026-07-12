@@ -14,3 +14,9 @@ resource "null_resource" "monitoring_alerts" {
     alert_email = "oncall@example.com"
   }
 }
+
+resource "null_resource" "prod_healthcheck" {
+  triggers = {
+    interval = "30s"
+  }
+}
