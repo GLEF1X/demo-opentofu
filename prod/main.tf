@@ -6,11 +6,6 @@ terraform {
     }
   }
 
-  backend "s3" {
-    bucket = "digger-demo-opentofu-state"
-    key    = "prod/terraform.tfstate"
-    region = "us-east-1"
-  }
 }
 
 resource "null_resource" "monitoring_alerts" {
